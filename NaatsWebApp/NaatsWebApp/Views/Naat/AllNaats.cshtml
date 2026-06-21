@@ -1,0 +1,30 @@
+﻿@model List<NaatsWebApp.Models.Naats>
+@{
+    ViewBag.Title = "AllNaats";
+}
+<b>Username : </b>@Session["nid"]
+
+---------------------------------
+<b>Name : </b>@Session["fn"]
+<br />
+<b>Album No: </b>@Request.QueryString["ano"]
+---------------------------------
+<b>Album title: </b>@Request.QueryString["title"]
+<h2>AllNaats</h2>
+<div>
+   <table>
+       @foreach(var n in Model)
+       { 
+           <tr>
+               <td>@n.title</td>
+               <td><audio controls id="@n.nno">
+                      <source src="@n.audiopath" type="audio/mp3" />
+                   </audio>
+               </td>
+           </tr>
+       }
+            
+   </table>
+</div>
+@Html.ActionLink("Create Naat", "CreateNaat", new { ano = @Request.QueryString["ano"], title = @Request.QueryString["title"] })
+

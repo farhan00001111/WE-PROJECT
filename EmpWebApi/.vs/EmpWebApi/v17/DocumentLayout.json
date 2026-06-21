@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|c:\\users\\scarface\\desktop\\web\\empwebapi\\empwebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|solutionrelative:empwebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|c:\\users\\scarface\\desktop\\web\\empwebapi\\empwebapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|solutionrelative:empwebapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\empwebapi\\models\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|solutionrelative:empwebapi\\models\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\empwebapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|solutionrelative:empwebapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\empwebapi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|solutionrelative:empwebapi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\empwebapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE9C8C4-A5C2-493D-B1A3-53C8FF125177}|EmpWebApi\\EmpWebApi.csproj|solutionrelative:empwebapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 258,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Web.config",
+              "RelativeDocumentMoniker": "EmpWebApi\\Web.config",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Web.config",
+              "RelativeToolTip": "EmpWebApi\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-25T07:49:10.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "EmpWebApi\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "EmpWebApi\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAgAAAAgZGZmZmYowA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T07:18:40.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EmpWebApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Models\\User.cs",
+              "RelativeToolTip": "EmpWebApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T11:27:36.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmpWebApi\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmpWebApi\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADIAAACAy8zMzMwqwDcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T08:15:36.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DBAccess.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Models\\DBAccess.cs",
+              "RelativeDocumentMoniker": "EmpWebApi\\Models\\DBAccess.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Models\\DBAccess.cs",
+              "RelativeToolTip": "EmpWebApi\\Models\\DBAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T07:59:54.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmpWebApi\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmpWebApi\\EmpWebApi\\Models\\Employee.cs",
+              "RelativeToolTip": "EmpWebApi\\Models\\Employee.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T07:18:09.569Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

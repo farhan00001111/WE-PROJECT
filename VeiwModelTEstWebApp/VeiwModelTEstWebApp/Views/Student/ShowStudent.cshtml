@@ -1,0 +1,49 @@
+﻿@model List<VeiwModelTEstWebApp.Models.Student>
+    @{
+        ViewBag.Title = "ShowStudent";
+    }
+
+    <h1>Show Student</h1>
+    <h1 class ="text-center text-success">
+        View Model Example</h1>
+        <br />
+        @using (Html.BeginForm())
+        {
+            <b>Fullname</b>@Html.TextBox("ntb")
+            <input type ="submit" value="Search" class="btnbtn-success" />
+        }
+
+        <br />
+        <h2 class ="text-center text-success">
+            Student List</h2>
+            <table class ="table table-hover table-bordered table-striped">
+                <tr>
+                    <th>
+                        ID
+                    </th>
+                    <th>
+                        Fname
+                    </th>
+                    <th>
+                        Fee Data
+                    </th>
+
+                </tr>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>
+                            @item.rollno
+                        </td>
+                        <td>
+                            @item.fname
+                        </td>
+                        <td>
+                            @Html.ActionLink("Check Fee", "Details", "Student", new { id = item.rollno }, new { @class = "btnbtn-success" })
+                        </td>
+
+                    </tr>
+                }
+                </table>
+
+

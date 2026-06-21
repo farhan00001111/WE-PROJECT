@@ -1,0 +1,47 @@
+﻿@model List<NaatsWebApp.Models.Naatkhuwaan>
+@using NaatsWebApp.Models;
+@using System.Data.SqlClient;
+@{
+    ViewBag.Title = "AllNK";
+    var cities = new List<SelectListItem>();
+    DBAccess db = new DBAccess();
+    db.OpenConnection();
+    string q = "select distinct city from naatkhuwaan";
+    SqlDataReader sdr = db.getData(q);
+    while (sdr.Read())
+    {
+        cities.Add(new SelectListItem { Text = sdr[0].ToString(), Value = sdr[0].ToString() });
+    }
+    var order = new List<SelectListItem>();
+    order.Add(new SelectListItem { Text = "ASC", Value = "ASC" });
+    order.Add(new SelectListItem { Text = "DESC", Value = "DESC" });
+}
+
+<h2>All NaatKhuwaans</h2>
+@using (Html.BeginForm())
+            {
+                <b>City :</b>
+                @Html.DropDownList("cities",cities,"Select")
+                <input type="submit" value="Search" />
+               
+            }
+<table class="table">
+    <tr>
+        <th>NaatKhuwaan Id</th>
+        <th>Full Name</th>
+        <th>Action</th>
+        <th>Action</th>
+        <th>Action</th>
+    </tr>
+    @foreach (var nk in Model)
+        {
+           <tr>
+               <td>@nk.nid</td>
+               <td>@nk.fullname</td>
+               <td>@Html.ActionLink("Delete", "Delete", new {nid=nk.nid})</td>
+               <td>@Html.ActionLink("Detail", "Detail",new {nid=nk.nid})</td>
+               <td>@Html.ActionLink("Edit", "Edit",new {nid=nk.nid})</td>
+           </tr>
+        }
+</table>
+

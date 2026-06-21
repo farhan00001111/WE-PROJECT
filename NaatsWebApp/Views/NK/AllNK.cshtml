@@ -1,0 +1,60 @@
+﻿@model List<NaatsWebApp.Models.Naatkhuwaan>
+@using NaatsWebApp.Models;
+@using System.Data.SqlClient;
+@{
+    ViewBag.Title = "AllNK";
+    var cities = new List<SelectListItem>();
+    DBAccess db = new DBAccess();
+    db.OpenConnection();
+    string query = "Select distinct city from NaatKhuwaan";
+    SqlDataReader sdr = db.getData(query);
+    while (sdr.Read())
+    {
+        cities.Add(new SelectListItem
+        {
+            Text = sdr["city"].ToString(),
+            Value = sdr["city"].ToString()
+        });
+
+    }
+    sdr.Close();
+    db.CloseConnection();
+}
+
+<h2>All NaatKhuwaans</h2>
+@using (Html.BeginForm())
+{
+    <b>City</b>
+    @Html.DropDownList("cities", cities, "Select")
+    <input type="submit" value=" Search" />
+
+}
+
+
+    <table class="table">
+
+
+        <tr>
+            <th>Naatkhuwaan Id</th>
+            <th>Full Name</th>
+            @*<th>City</th>
+            <th>Gender</th>*@
+            <th  colspan="3">Action</th>
+        </tr>
+        @foreach (var nk in Model)
+        {
+            <tr>
+                <td>@nk.nid</td>
+                <td>@nk.fullname</td>
+         
+                <td>@Html.ActionLink("Delete","Delete", new { nid = nk.nid }, new {@class= "btn btn-dark text-white" })</td>
+                <td>@Html.ActionLink("Detail","Detail", new { nid = nk.nid }, new { @class = "btn btn-dark text-white" })</td>
+                <td>@Html.ActionLink("Edit","Edit", new { nid = nk.nid }, new { @class = "btn btn-dark text-white" })</td>
+            </tr>
+        }
+    </table>
+
+
+
+
+

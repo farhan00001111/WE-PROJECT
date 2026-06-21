@@ -1,0 +1,40 @@
+﻿@model IEnumerable<NaatsWebApp.Models.Album>
+
+@{
+    ViewBag.Title = "AllAlbums";
+}
+
+<b>Username : </b>@Session["nid"]
+<br />
+<b>Name : </b>@Session["fn"]
+<br />
+<h2>All Albums</h2>
+<table class="table">
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                <a href="/Naat/AllNaats?nid=@Session["nid"]&&ano=@item.ano&&title=@item.title">
+
+                <img src="@item.imgpath" height="100" width="100"/>
+                </a>
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ano)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.title)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.year)
+            </td>
+            @*<td>
+                @Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })
+            </td>*@
+        </tr>
+    }
+
+</table>
+<a href="https://biit.edu.pk/Team" tabindex="-blank">Click Here!</a>

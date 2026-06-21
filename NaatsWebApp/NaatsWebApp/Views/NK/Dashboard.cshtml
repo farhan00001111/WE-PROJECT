@@ -1,0 +1,16 @@
+﻿
+@{
+    ViewBag.Title = "Dashboard";
+}
+
+<h2>Dashboard</h2>
+<b>Username : </b>@Session["nid"]
+<br />
+<b>Name : </b>@Session["fn"]
+<br />
+@Html.ActionLink("All NaatKhuwaan", "AllNK", "NK")
+<br />
+@Html.ActionLink("Create Album", "CreateAlbum", "Album")
+<br />
+@Html.ActionLink("All Albums", "AllAlbums", "Album", new { nid = Session["nid"] },null)
+

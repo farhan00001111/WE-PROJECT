@@ -1,0 +1,27 @@
+﻿@model List<CookiesTestWebApp.Models.BookStatus>
+
+@{
+    ViewBag.Title = "BookStatus";
+}
+
+<h2>BookStatus</h2>
+    @using (Html.BeginForm("BookStatus","BookStatus",FormMethod.Post))
+     {
+
+        <table class="table">
+
+            @for (int i=0; i<Model.Count; i++) 
+            {
+            <tr>
+                <td>@Html.CheckBoxFor(model => model[i].status)</td>
+                <td>@Model[i].username</td>
+                <td>@Model[i].booktitle</td>
+                <td>@Html.HiddenFor(model => model[i].username)</td>
+                <td>@Html.HiddenFor(model => model[i].booktitle)</td>
+            </tr>
+
+             }
+
+        </table>
+   <input  type="submit" name="Submit"/>
+     }

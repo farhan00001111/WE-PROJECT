@@ -1,0 +1,61 @@
+﻿@model IEnumerable<NaatsWebApp.Models.Album>
+
+@{
+    ViewBag.Title = "AllAlbums";
+}
+<b>User ID: </b>@Session["nid"]
+<br />
+<b>Name: </b>@Session["fn"]
+<br />
+<h2 style="text-align:center;margin-bottom:15px">All Albums</h2>
+
+
+<table class="table">
+    @*<tr>
+        <th>
+            @Html.DisplayNameFor(model => model.nid)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ano)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.title)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Year)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.imgpath)
+        </th>
+        <th></th>
+    </tr>*@
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+              <a href="/Naat/AllNaats?nid=@Session["nid"]&&ano=@item.ano&&title=@item.title">
+                  <img src="@item.imgpath" height="100" width="100" />
+              </a>
+            </td>
+            
+            <td>
+                @Html.DisplayFor(modelItem => item.ano)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.title)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Year)
+            </td>
+
+            @*<td>
+                    @Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+                    @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+                    @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })
+                </td>*@
+        </tr>
+    }
+
+</table>
+@*<a href="https://biit.edu.pk/Team" target="_blank">Click Here</a>*@

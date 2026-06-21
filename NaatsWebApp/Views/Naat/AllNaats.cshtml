@@ -1,0 +1,53 @@
+﻿@model List<NaatsWebApp.Models.Naats>
+@{
+    ViewBag.Title = "AllNaats";
+}
+<style>
+#hyperlink{
+    display:flex;
+    justify-content:right;
+}
+</style>
+
+
+
+<div>
+
+<span style="font-weight: bold;">User ID: </span>@Session["nid"]
+<span style="font-weight: bold;margin-left:40px">Name: </span>@Session["fn"]
+</div>
+
+
+<div>
+
+<span style="font-weight: bold;">Album No:</span>@Request.QueryString["ano"]
+<span style="font-weight: bold;margin-left:65px">Title:</span>@Request.QueryString["title"]
+</div>
+
+
+
+<h2 style="text-align:center">All Naats</h2>
+<div>
+    <table>
+
+@foreach (var n in Model)
+            {
+    <tr>
+        <td>
+            @n.title
+        </td>
+        <td>
+            <audio controls id="@n.nno">
+                <source src="@n.audiopath" type="audio/mpeg" />
+            </audio>
+        </td>
+    </tr>
+            }
+    </table>
+</div>
+<div id="hyperlink">
+
+@Html.ActionLink("Create Naat", "CreateNaat", new {  ano = @Request.QueryString["ano"],title= @Request.QueryString["title"] },new {@class= "btn btn-dark text-white" })
+
+</div>
+

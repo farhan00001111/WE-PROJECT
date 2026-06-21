@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\models\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:models\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\views\\student\\partial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:views\\student\\partial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\views\\student\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:views\\student\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\views\\student\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:views\\student\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|c:\\users\\scarface\\desktop\\web\\partialtestwebapp\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\views\\test\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:views\\test\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\views\\shared\\footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:views\\shared\\footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\views\\shared\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FED73DE-1CE4-4F24-8908-7D46B8F918DE}|PartialTestWebApp.csproj|solutionrelative:views\\shared\\header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Partial.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Student\\Partial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Partial.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Student\\Partial.cshtml",
+              "RelativeToolTip": "Views\\Student\\Partial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T07:58:15.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Student\\SignIn.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\SignIn.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Student\\SignIn.cshtml",
+              "RelativeToolTip": "Views\\Student\\SignIn.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T07:52:13.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Student\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\SignUp.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Student\\SignUp.cshtml",
+              "RelativeToolTip": "Views\\Student\\SignUp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T07:50:56.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBAccess.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Models\\DBAccess.cs",
+              "RelativeDocumentMoniker": "Models\\DBAccess.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Models\\DBAccess.cs",
+              "RelativeToolTip": "Models\\DBAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T07:40:23.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAABgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T06:14:44.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Shared\\Footer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Footer.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Shared\\Footer.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Footer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T05:53:54.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Shared\\Header.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Header.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Shared\\Header.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T05:51:21.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Test\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Test\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Views\\Test\\Index.cshtml",
+              "RelativeToolTip": "Views\\Test\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-18T05:49:08.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Controllers\\TestController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T05:48:21.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "Models\\Users.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Models\\Users.cs",
+              "RelativeToolTip": "Models\\Users.cs",
+              "ViewState": "AgIAAAUAAACYMzMzMzMTwAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T06:13:05.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\PartialTestWebApp\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-18T08:59:00.507Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

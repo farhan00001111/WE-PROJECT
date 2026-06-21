@@ -1,0 +1,15 @@
+﻿
+@{
+    ViewBag.Title = "ShowDF";
+    var cookie = Request.Cookies["fdcookies"];
+
+}
+
+<h2>Cookies Date</h2>
+@if (cookie!=null)
+            {
+    <b>Day:</b>@cookie["day"]<br />
+    <b>Day:</b>@cookie["fruit"]<br />
+
+            }
+

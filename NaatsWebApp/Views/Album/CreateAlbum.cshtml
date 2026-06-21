@@ -1,0 +1,101 @@
+﻿@model NaatsWebApp.Models.Album
+
+@{
+    ViewBag.Title = "CreateAlbum";
+}
+
+<style>
+    #box1 {
+        display: flex;
+        justify-content:space-between;
+
+       
+        
+
+    } 
+    #space{
+    margin:8px 0px;
+    }
+
+</style>
+<b>User ID: </b>@Session["nid"]
+<br />
+<b>Name: </b>@Session["fn"]
+<br />
+
+<h2 style="text-align:center">Create Album</h2>
+
+@using (Html.BeginForm("CreateAlbum", "Album", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        @*<h4>Album</h4>*@
+        <hr />
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+    <div id="box1">
+
+        <div>
+
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.ano, htmlAttributes: new { @class = "control-label col-md-0" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.ano, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.ano, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.title,  htmlAttributes: new { @class = "control-label col-md-0" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.title, new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.title, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.Year, htmlAttributes: new { @class = "control-label col-md-0" })
+            <div class="col-md-10">
+                @Html.EditorFor(model => model.Year,  new { htmlAttributes = new { @class = "form-control" } })
+                @Html.ValidationMessageFor(model => model.Year, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        </div>
+
+       <div>
+
+       
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.imgfile, htmlAttributes: new { @class = "control-label col-md-0" })
+            <div id="space">
+
+            <div class="col-md-10">
+                @Html.TextBoxFor(model => model.imgfile, new { type = "file", htmlAttributes = new { @class = "form-control " } })
+                @Html.ValidationMessageFor(model => model.imgfile, "", new { @class = "text-danger" })
+            </div>
+            </div>
+        </div>
+@if (IsPost && Model.imgpath!=null)
+{
+    <div id="box1">
+        <img src="@Model.imgpath" height="200" width="200" />
+    </div>
+}
+       </div>
+     
+    </div>
+
+        <div class="form-group">
+            <div class="col-md-offset-2 col-md-10">
+                <input type="submit" value="Create" class="btn btn-default" />
+            </div>
+        </div>
+    </div>
+}
+
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>

@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|d:\\semester 06\\web enginering\\lab work\\veiwmodeltestwebapp\\veiwmodeltestwebapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|solutionrelative:veiwmodeltestwebapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\veiwmodeltestwebapp\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|solutionrelative:veiwmodeltestwebapp\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\veiwmodeltestwebapp\\views\\student\\showstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|solutionrelative:veiwmodeltestwebapp\\views\\student\\showstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\veiwmodeltestwebapp\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|solutionrelative:veiwmodeltestwebapp\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\veiwmodeltestwebapp\\models\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|solutionrelative:veiwmodeltestwebapp\\models\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\veiwmodeltestwebapp\\veiwmodel\\studentfeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A860E90-6066-414A-A2BE-F8BC1F2B20BC}|VeiwModelTEstWebApp\\VeiwModelTEstWebApp.csproj|solutionrelative:veiwmodeltestwebapp\\veiwmodel\\studentfeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 258,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "VeiwModelTEstWebApp\\Views\\Student\\Details.cshtml",
+              "ToolTip": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "VeiwModelTEstWebApp\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-04T06:20:58.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShowStudent.cshtml",
+              "DocumentMoniker": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Views\\Student\\ShowStudent.cshtml",
+              "RelativeDocumentMoniker": "VeiwModelTEstWebApp\\Views\\Student\\ShowStudent.cshtml",
+              "ToolTip": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Views\\Student\\ShowStudent.cshtml",
+              "RelativeToolTip": "VeiwModelTEstWebApp\\Views\\Student\\ShowStudent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-04T06:13:33.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "VeiwModelTEstWebApp\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "VeiwModelTEstWebApp\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABAAAAAAgpmZmZntvwMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T06:07:00.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentFeeViewModel.cs",
+              "DocumentMoniker": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\VeiwModel\\StudentFeeViewModel.cs",
+              "RelativeDocumentMoniker": "VeiwModelTEstWebApp\\VeiwModel\\StudentFeeViewModel.cs",
+              "ToolTip": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\VeiwModel\\StudentFeeViewModel.cs",
+              "RelativeToolTip": "VeiwModelTEstWebApp\\VeiwModel\\StudentFeeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAMzMzMzMrwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T06:04:35.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Fee.cs",
+              "DocumentMoniker": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Models\\Fee.cs",
+              "RelativeDocumentMoniker": "VeiwModelTEstWebApp\\Models\\Fee.cs",
+              "ToolTip": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Models\\Fee.cs",
+              "RelativeToolTip": "VeiwModelTEstWebApp\\Models\\Fee.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T06:01:50.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "VeiwModelTEstWebApp\\Models\\Student.cs",
+              "ToolTip": "D:\\Semester 06\\Web Enginering\\Lab Work\\VeiwModelTEstWebApp\\VeiwModelTEstWebApp\\Models\\Student.cs",
+              "RelativeToolTip": "VeiwModelTEstWebApp\\Models\\Student.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T05:57:58.786Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

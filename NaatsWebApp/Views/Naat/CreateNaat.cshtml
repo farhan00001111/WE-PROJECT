@@ -1,0 +1,49 @@
+﻿@model NaatsWebApp.Models.Naats
+
+@{
+    ViewBag.Title = "CreateNaat";
+    var ano = Request.QueryString["ano"];
+}
+<div>
+
+    <span style="font-weight: bold;">User ID: </span>@Session["nid"]
+    <span style="font-weight: bold;margin-left:40px">Name: </span>@Session["fn"]
+</div>
+
+
+<div>
+
+    <span style="font-weight: bold;">Album No:</span>@Request.QueryString["ano"]
+    <span style="font-weight: bold;margin-left:65px">Title:</span>@Request.QueryString["title"]
+</div>
+
+<h2 style="text-align:center">Create Naat</h2>
+@using (Html.BeginForm("CreateNaat", "Naat", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.LabelFor(model=>model.nno,"Naat No", htmlAttributes: new { @class = "control-label col-md-0" })
+    <div>
+
+    @Html.EditorFor(model => model.nno, new { htmlAttributes = new { @class = "form-control " } })
+    </div>
+  <div style="margin-top:10px">
+
+    @Html.LabelFor(model=>model.audiofile,"Choose Audio File", htmlAttributes: new { @class = "control-label col-md-0" })
+  </div>
+
+            
+
+      <div >
+
+        @Html.TextBoxFor(model => model.audiofile, new { type = "file", htmlAttributes = new { @class = "form-control " } })
+      </div>
+
+      <div>
+          @Html.Hidden("albno",@ano)
+          @Html.Hidden("title", @Request.QueryString["title"])
+      </div>
+    <div style="margin-top:15px">
+
+        <input type="submit" value="Submit" class="btn btn-dark text-white" />
+    </div>
+
+}

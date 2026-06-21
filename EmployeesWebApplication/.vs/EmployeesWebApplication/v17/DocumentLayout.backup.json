@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\employeeswebapplication\\views\\employee\\allemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\views\\employee\\allemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|c:\\users\\scarface\\desktop\\web\\employeeswebapplication\\employeeswebapplication\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|c:\\users\\scarface\\desktop\\web\\employeeswebapplication\\employeeswebapplication\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\employeeswebapplication\\views\\employee\\saveuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\views\\employee\\saveuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\employeeswebapplication\\views\\employee\\saveemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\views\\employee\\saveemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\employeeswebapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\employeeswebapplication\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\employeeswebapplication\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FEF377BF-9825-4BC1-BD2E-75FBAF85B06F}|EmployeesWebApplication\\EmployeesWebApplication.csproj|solutionrelative:employeeswebapplication\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 258,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Web.config",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Web.config",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Web.config",
+              "RelativeToolTip": "EmployeesWebApplication\\Web.config",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwCMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-25T07:50:58.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SaveUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\SaveUser.cshtml",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Views\\Employee\\SaveUser.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\SaveUser.cshtml",
+              "RelativeToolTip": "EmployeesWebApplication\\Views\\Employee\\SaveUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T11:34:00.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Models\\User.cs",
+              "RelativeToolTip": "EmployeesWebApplication\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T11:32:48.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "EmployeesWebApplication\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-12T07:38:11.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SaveEmp.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\SaveEmp.cshtml",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Views\\Employee\\SaveEmp.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\SaveEmp.cshtml",
+              "RelativeToolTip": "EmployeesWebApplication\\Views\\Employee\\SaveEmp.cshtml",
+              "ViewState": "AgIAABMAAAAAKTMzMzMLwB8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-11T07:51:57.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AllEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\AllEmployee.cshtml",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Views\\Employee\\AllEmployee.cshtml",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Views\\Employee\\AllEmployee.cshtml",
+              "RelativeToolTip": "EmployeesWebApplication\\Views\\Employee\\AllEmployee.cshtml",
+              "ViewState": "AgIAAB4AAACgYmZmZmYkwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-10T07:03:32.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeesWebApplication\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAFIAAAAAPDMzMzPzv1gAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T06:54:36.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeesWebApplication\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\SCARFACE\\Desktop\\web\\EmployeesWebApplication\\EmployeesWebApplication\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeesWebApplication\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T06:51:45.404Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

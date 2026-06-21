@@ -1,0 +1,41 @@
+﻿@model VeiwModelTEstWebApp.VeiwModel.StudentFeeViewModel
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+<html xmlns ="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>View Model Student Fee</title>
+    </head>
+    <body>
+        <h1 class ="text-center text-success">
+            Student Details</h1>
+            <div>Rollno: @Model.students.rollno</div>
+            <div>Fullname: @Model.students.fname</div>
+            <div>Gender: @Model.students.gender</div>
+            <div>Class: @Model.students.clas</div>
+            <div>Job: @Model.students.job</div>
+            <hr />
+            <br />
+            <h1 class ="text-center text-success">
+                Fee Details</h1>
+                <table class ="table table-bordered table-hover table-striped">
+                    <tr>
+                        <th>Rollno</th>
+                        <th>Class</th>
+                        <th>Amount</th>
+                    </tr>
+                    @foreach (var item in Model.fees)
+                    {
+                        <tr>
+                            <td>@item.rollno</td>
+                            <td>@item.clas</td>
+                            <td>@item.amt</td>
+                        </tr>
+                    }
+                    </table>
+    </body>
+    </html>
+
+
